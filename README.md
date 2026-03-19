@@ -1,66 +1,99 @@
-# 👋 Hola, soy Light
-💻 Desarrollador apasionado por crear soluciones web modernas, escalables y funcionales.
+<div align="center">
+
+# lightKic
+```
+Full Stack Developer · México 🇲🇽
+```
+
+![Web](https://img.shields.io/badge/Web_Development-181717?style=flat-square)
+![Backend](https://img.shields.io/badge/Backend-181717?style=flat-square)
+![Security](https://img.shields.io/badge/Security-181717?style=flat-square)
+
+</div>
 
 ---
 
-## 🚀 Sobre mí
+## 👋 Sobre mí
 
-* 🔭 Actualmente trabajando en proyectos web y aplicaciones modernas
-* 🌱 Aprendiendo constantemente nuevas tecnologías
-* 🧠 Interesado en desarrollo backend, frontend y arquitectura de software
-* ⚡ Me gusta resolver problemas reales con código
+Desarrollador apasionado por crear soluciones web modernas, escalables y funcionales.
+Me interesa el backend, el frontend y la arquitectura de software.
 
----
-
-## 🛠️ Tecnologías y herramientas
-
-* 💻 Lenguajes: JavaScript, TypeScript, Python
-* 🌐 Frontend: React, HTML, CSS
-* ⚙️ Backend: Node.js, APIs REST
-* 🗄️ Base de datos: MongoDB, SQLite
-* 🔧 Herramientas: Git, Docker, Postman
+- 🔭 Trabajando en proyectos web y aplicaciones modernas
+- 🌱 Aprendiendo constantemente nuevas tecnologías
+- 🧠 Interesado en desarrollo backend, frontend y arquitectura de software
+- ⚡ Me gusta resolver problemas reales con código
 
 ---
 
-## 📌 Proyectos destacados
+## 🛠️ Tecnologías
+```yaml
+Lenguajes:      JavaScript · TypeScript · Python
+Frontend:       React · HTML · CSS
+Backend:        Node.js · REST APIs
+Bases de datos: MongoDB · SQLite
+Herramientas:   Git · Docker · Postman
+```
 
-### 🎬 CineX
+---
 
-Aplicación web para gestión y visualización de contenido multimedia.
+## 🎬 Proyecto destacado — CineX
 
-**Características:**
+> Aplicación web para gestión y visualización de contenido multimedia · **En desarrollo**
 
-* 📂 Organización de contenido tipo streaming
-* 🔐 Autenticación de usuarios
-* ⚡ Interfaz moderna y rápida
+- 📂 Organización de contenido tipo streaming
+- 🔐 Autenticación de usuarios
+- ⚡ Interfaz moderna y rápida
+
+`Gestión de contenido` `Autenticación` `UI moderna` `Datos estructurados`
 
 ---
 
 ## 📈 Objetivo profesional
 
-Seguir creciendo como desarrollador, participar en proyectos grandes y construir aplicaciones que impacten a muchas personas.
+Seguir creciendo como desarrollador, participar en proyectos grandes y construir
+aplicaciones que impacten a muchas personas.
 
 ---
 
 ## 🤝 Colaboración
 
-Estoy abierto a colaborar en:
+Abierto a colaborar en:
 
-* Proyectos web
-* Ideas innovadoras
-* Desarrollo backend/frontend
-
----
-
-## 📫 Contacto
-
-
-* 💼 GitHub: https://github.com/lightKic
+- Proyectos web
+- Ideas innovadoras
+- Desarrollo backend / frontend
+```js
+if (project.isInteresting()) {
+    lightKic.collaborate();
+}
+```
 
 ---
 
-## ⚡ Frase
+## 📊 GitHub Stats
 
-> "El código no solo funciona, también cuenta una historia."
+<div align="center">
+
+![Stats](https://github-readme-stats.vercel.app/api?username=lightKic&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lightKic&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
+```bash
+$ whoami
+→ lightKic · full stack developer
+
+$ while(alive) { code(); learn(); improve(); }
+→ running...
+```
+
+> *"El código no solo funciona, también cuenta una historia."*
+
+---
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-lightKic-181717?style=flat&logo=github)](https://github.com/lightKic)
+
+</div>
