@@ -1,6 +1,6 @@
 <div align="center">
 
-# lightKic
+# Fernando Carvajal
 ```
 Full Stack Developer · México 🇲🇽
 ```
